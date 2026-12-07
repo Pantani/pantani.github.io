@@ -86,6 +86,13 @@ Independent work combining blockchain developer tooling with occasional project-
 - Added genesis validation and simulation coverage, and corrected concurrency issues in CLI progress and context-aware input handling.
 - Implemented validation and invariants for SPN chain-launch requests, campaign associations and share accounting.
 
+### Blockchain Security Expert — Chain Security Evaluation Track — CertiK
+
+**Full-time · Dec 2026–Present · Remote (US)**
+
+- Security evaluation of blockchain nodes, validators, consensus, mempool, networking and chain modules across Cosmos SDK/CometBFT, Geth and Hyperledger.
+- Building scripts and test scenarios that simulate validator and network behavior, stress conditions and edge cases.
+
 ### Blockchain Engineer, Go — Cosmos Hub & Interoperability — Interchain Foundation
 
 **Full-time · Jun 2022–Feb 2023 · Remote · in parallel with All in Bits**
